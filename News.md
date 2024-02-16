@@ -1,3 +1,8 @@
+_16/02/2024_
+The app & the backend are connected!👯 
+On the Android app, the user can sign up on a "My account" page. He is immediately signed in after. 
+Next step: redesign the flow + use interceptor & a refresh token 
+
 _14/02/2024_
 
 @yazaroual created a first version of the API with Ktor, with authentication and authorization using a JWT and already deployed it on Digital Ocean (& on a UE server obviously)! Many thanks for this work 🔥 
